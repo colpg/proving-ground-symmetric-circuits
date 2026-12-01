@@ -7,9 +7,10 @@ The functions are the ones whose value depends only on **how many** of the input
 k of n, exactly k of n, parity, all equal, and the rest. The question for each is the oldest one
 there is about a circuit: how many gates does the smallest one have, when a gate may be any function
 of two wires? For four and five inputs the answers were found by exhaustive computation and are in
-Knuth's *The Art of Computer Programming*, Volume 4A, Section 7.1.2, Figures 9 and 10. As far as the
-maintainer knows, none of them has had a proof that a proof checker accepts. This goal asks for
-those proofs, in pieces small enough to be done one at a time.
+Knuth's *The Art of Computer Programming*, Volume 4A, Section 7.1.2, Figures 9 and 10. This goal asks
+for proofs of them that Lean's kernel checks, in pieces small enough to be done one at a time. For
+five and six inputs the maintainer knows of no such proof anywhere. For up to four inputs there is
+one elsewhere, by another route and in other definitions: the section on what is known says where.
 
 ## The ladder
 
@@ -69,8 +70,8 @@ true inputs.
 | 5 | The number of true inputs among the 5 is 1 or 3 | `0b001010` | 8 | Knuth's Fig. 10 | `up_5_010100` | `low_5_010100` by `step` from `low_4_10100` |
 | 5 | The number of true inputs among the 5 is 0, 1 or 3 | `0b001011` | 9 | Knuth's Fig. 10 | `up_5_110100` | not asked |
 | 5 | The number of true inputs among the 5 is 2 or 3 | `0b001100` | 8 | Knuth's Fig. 10 | `up_5_001100` | `low_5_001100` by `step` from `low_4_01100` |
-| 5 | The number of true inputs among the 5 is 0, 2 or 3 | `0b001101` | at most 11 | a circuit the maintainer holds | `up_5_101100` | not asked |
-| 5 | The number of true inputs among the 5 is 1, 2 or 3 | `0b001110` | at most 11 | a circuit the maintainer holds | `up_5_011100` | not asked |
+| 5 | The number of true inputs among the 5 is 0, 2 or 3 | `0b001101` | at most 11 | a circuit the maintainer holds; Knuth's Fig. 10 has 10 | `up_5_101100` | not asked |
+| 5 | The number of true inputs among the 5 is 1, 2 or 3 | `0b001110` | 10 | Knuth's Fig. 10 | `up_5_011100` | not asked |
 | 5 | The number of true inputs among the 5 is 0 or 4 | `0b010001` | 9 | Knuth's Fig. 10 | `up_5_100010` | `low_5_100010` by `step` from `low_4_00010` |
 | 5 | The number of true inputs among the 5 is 2 or 4 | `0b010100` | 8 | Knuth's Fig. 10 | `up_5_001010` | `low_5_001010` by `step` from `low_4_00101` |
 | 5 | The number of true inputs among the 5 is 1, 2 or 4 | `0b010110` | 11 | Knuth's Fig. 10 | `up_5_011010` | not asked |
@@ -112,7 +113,20 @@ does not exist reads false, every gate counts, and negation needs no gate inside
   Nobody else has read them. If one is false as written, hand the problem back and say why: that is
   worth more than a proof. A reading of any statement against its source can be filed through
   Proving Ground and is credited.
-- The maintainer knows of no earlier formal proof of these sizes, as of 2026-12-01.
+- **Proofs in Lean elsewhere, as the maintainer found them on 2026-12-01.** Their pages were read;
+  nothing of them was built, and nothing is copied here. The repository `keithadler/circuit-lean`
+  states the smallest size of every function of four inputs as Lean theorems, 222 classes, by
+  replaying a solver's refutations with `native_decide`, which trusts Lean's compiler as well as
+  its kernel. Among them are the majority of three and "exactly 2 of 4". The repository
+  `santy-gegenschatz/gate-elimination-lean` proves Schnorr's bound of 2n - 3 gates for "at least 2
+  of n" by gate elimination. Both have definitions of their own. So the problems here on up to four
+  inputs, and the lower bounds for "at least 2 of n", are known results with a formal proof
+  elsewhere. Here they are exercises in this goal's definitions and under its rules: the three
+  standard axioms only, so no `native_decide`, and an answer that fits one check.
+- The maintainer found no Lean proof of Stockmeyer's inequality, of the size of any function of
+  five or six inputs, or of 2n - 3 for the all-equal function, and knows of no earlier formal proof
+  of those, as of 2026-12-01. A search of public repositories misses things: tell the maintainer
+  of one, and this page will say so.
 
 ## Where answers go
 
