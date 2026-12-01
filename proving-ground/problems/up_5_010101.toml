@@ -1,0 +1,14 @@
+id = "up_5_010101"
+kind = "prove"
+theorem = "Sym.up_5_010101"
+statement = "Sym.up_5_010101.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "An upper bound: show a circuit. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. An answer is a list of at most 4 gates and the wire to read, and Lean's kernel checks all 32 inputs: `⟨[⟨8, 0, 1⟩, ...], out, by decide, by decide⟩` is the whole proof once the gates are right. 4 is the smallest possible: the maintainer's table has it, from a solver that listed every smaller circuit and from two lemmas. The maintainer holds a circuit of this size and has not published it."
+
+[source]
+id = "The maintainer's table of smallest circuits (two lemmas and a solver), 5 inputs"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "Some circuit of at most 4 gates decides whether an odd number of the 5 inputs are true."

@@ -1,0 +1,14 @@
+id = "exact_6_0001000"
+kind = "prove"
+theorem = "Sym.exact_6_0001000"
+statement = "Sym.exact_6_0001000.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "The two bounds together. It has a cut: it follows from `up_6_0001000` and `low_6_0001000`, so nobody has to answer it by itself. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. "
+
+[source]
+id = "The maintainer's table of smallest circuits (two lemmas and a solver), 6 inputs"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "The smallest circuit that decides whether exactly 3 of the 6 inputs are true has exactly 11 gates."

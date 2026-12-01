@@ -1,0 +1,4 @@
+id = "low_4_01100_by_step"
+parent = "low_4_01100"
+children = ["step", "low_3_1100"]
+theorem = "Sym.low_4_01100_by_step"

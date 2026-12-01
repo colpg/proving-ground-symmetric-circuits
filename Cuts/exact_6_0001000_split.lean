@@ -1,0 +1,6 @@
+import Sym.Statements
+open Circuits
+
+theorem Sym.exact_6_0001000_split (h1 : Sym.up_6_0001000.Statement) (h2 : Sym.low_6_0001000.Statement) :
+    Sym.exact_6_0001000.Statement :=
+  ⟨h1, h2⟩

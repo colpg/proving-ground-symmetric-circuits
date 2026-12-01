@@ -1,0 +1,4 @@
+id = "exact_6_0001000_split"
+parent = "exact_6_0001000"
+children = ["up_6_0001000", "low_6_0001000"]
+theorem = "Sym.exact_6_0001000_split"

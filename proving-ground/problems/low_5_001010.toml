@@ -1,0 +1,14 @@
+id = "low_5_001010"
+kind = "prove"
+theorem = "Sym.low_5_001010"
+statement = "Sym.low_5_001010.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "A lower bound that has a cut: it follows from `step` and `low_4_00101`. Fix one input to false and what is left decides whether the number of true inputs among the 4 is 2 or 4, which needs 6 gates, and `step` says that a circuit for the larger function has two gates more. So nobody has to answer this by itself, though a direct proof is an answer too. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. "
+
+[source]
+id = "D. E. Knuth, The Art of Computer Programming, Volume 4A, Section 7.1.2, Fig. 10: minimum cost 8"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "No circuit of 7 gates decides whether the number of true inputs among the 5 is 2 or 4."

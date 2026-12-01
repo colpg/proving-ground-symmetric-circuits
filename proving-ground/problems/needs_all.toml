@@ -1,0 +1,14 @@
+id = "needs_all"
+kind = "prove"
+theorem = "Sym.needs_all"
+statement = "Sym.needs_all.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "The oldest lower bound, for every function and not only for those of this goal. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. The hypothesis says that each input matters: for input i there is an input list on which flipping bit i changes the value. A wire's value can depend only on the inputs that are below it in the circuit, and a gate joins at most two such sets, so g gates reach at most g + 1 inputs. A gate may read a wire that does not exist, which reads false and reaches no input. If the statement is false as written, hand the problem back and say why."
+
+[source]
+id = "A classical bound, written by this goal's maintainer in the terms of Sym/Defs.lean"
+address = "https://github.com/colpg/proving-ground-symmetric-circuits/blob/master/Sym/Defs.lean"
+in_words = "A function that depends on every one of its n inputs has no circuit of fewer than n - 1 gates."

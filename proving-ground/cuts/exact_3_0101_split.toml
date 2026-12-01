@@ -1,0 +1,4 @@
+id = "exact_3_0101_split"
+parent = "exact_3_0101"
+children = ["up_3_0101", "low_3_0101"]
+theorem = "Sym.exact_3_0101_split"

@@ -1,0 +1,22 @@
+name = "symmetric_goal"
+# A bare `lake build` builds only the definitions and the statements. Answers and cuts are built by tools/build.sh,
+# inside a sandbox, because an answer can run code while it builds.
+defaultTargets = ["Sym"]
+
+[[lean_lib]]
+name = "Sym"
+
+# Every file in Problems/ is a module of its own; there is no root module.
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+
+# Every file in Proofs/ is a module of its own; there is no root module.
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+# Every file in Cuts/ is a module of its own; there is no root module.
+[[lean_lib]]
+name = "Cuts"
+globs = ["Cuts.+"]

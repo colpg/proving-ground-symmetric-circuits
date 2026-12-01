@@ -1,0 +1,14 @@
+id = "low_2_010"
+kind = "prove"
+theorem = "Sym.low_2_010"
+statement = "Sym.low_2_010.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "A lower bound with no shortcut known to the maintainer: every circuit of 0 gates on 2 inputs has to be ruled out. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. The count is small. "
+
+[source]
+id = "The maintainer's table of smallest circuits (two lemmas and a solver), 2 inputs"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "No circuit of 0 gates decides whether exactly 1 of the 2 inputs is true."

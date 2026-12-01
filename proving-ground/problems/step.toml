@@ -1,0 +1,14 @@
+id = "step"
+kind = "prove"
+theorem = "Sym.step"
+statement = "Sym.step.Statement"
+level = "hard"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Stockmeyer's inequality, the engine of this goal's lower bounds. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. Fixing one of the n + 1 inputs to false leaves `sym (v % 2 ^ (n + 1))` on n inputs, and fixing it to true leaves `sym (v / 2)`. The three hypotheses say that the functions left by fixing two inputs to false and false, to false and true, and to true and true differ pairwise, as functions of n - 1 inputs. The argument: take a smallest circuit. None of its gates ignores a wire or reads a wire that is not there, or it could be taken out. So its first gate reads two inputs. If no other gate read either of them, the rest would see the two through one bit, and two of the three functions would be equal. So one of the two is read by two gates; fix it, and both of those gates become a copy of their other wire, its complement, or a constant, and fold into the gates that read them. The statement is the maintainer's writing of the inequality for this model of circuits, where a wire that does not exist reads false and negation is free inside a circuit. The goal mod3 has an accepted proof of the special case for counting modulo 3 (`step` there), in the same model. If the statement is false as written, hand the problem back and say why: that is worth more than a proof."
+
+[source]
+id = "L. J. Stockmeyer, Mathematical Systems Theory 10 (1977), 323-336; D. E. Knuth, The Art of Computer Programming, Volume 4A, Section 7.1.2, exercise 80"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "If fixing two inputs of a function of the number of true inputs leaves three different functions, a circuit for it has two gates more than a circuit for what fixing one input leaves, for either value."

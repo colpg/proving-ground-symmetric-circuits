@@ -1,0 +1,8 @@
+title = "Smallest circuits for functions of the number of true inputs, up to six inputs"
+licence = "Apache-2.0"
+statements = "Sym.Statements"
+# The exact sizes, the upper bounds that stand alone, and the general statements. Lower bounds and the upper bounds
+# under an exact size are reached through cuts.
+roots = ["exact_2_011", "exact_2_010", "exact_3_0111", "exact_3_0011", "exact_3_0101", "exact_3_1100", "exact_4_01111", "exact_4_00111", "exact_4_01000", "exact_4_00010", "exact_4_01010", "exact_4_10001", "exact_4_10100", "exact_4_01100", "exact_4_00101", "up_5_011111", "up_5_001111", "exact_5_000111", "up_5_010000", "exact_5_001000", "up_5_010101", "up_5_100001", "up_5_101000", "up_5_011000", "exact_5_010100", "up_5_110100", "exact_5_001100", "up_5_101100", "up_5_011100", "exact_5_100010", "exact_5_001010", "up_5_011010", "up_5_100110", "exact_6_0001000", "exact_6_0100010", "exact_6_0010101", "step", "neg_in", "neg_out", "needs_all", "all_equal_up", "all_equal_low"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["Sym"]

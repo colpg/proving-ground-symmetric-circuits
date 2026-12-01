@@ -1,0 +1,14 @@
+id = "up_4_01111"
+kind = "prove"
+theorem = "Sym.up_4_01111"
+statement = "Sym.up_4_01111.Statement"
+level = "warm-up"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "An upper bound: show a circuit. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. An answer is a list of at most 3 gates and the wire to read, and Lean's kernel checks all 16 inputs: `⟨[⟨8, 0, 1⟩, ...], out, by decide, by decide⟩` is the whole proof once the gates are right. 3 is the smallest possible: it is the cost in Knuth's Fig. 9. The maintainer holds a circuit of this size and has not published it."
+
+[source]
+id = "D. E. Knuth, The Art of Computer Programming, Volume 4A, Section 7.1.2, Fig. 9: minimum cost 3"
+address = "https://www-cs-faculty.stanford.edu/~knuth/taocp.html"
+in_words = "Some circuit of at most 3 gates decides whether at least 1 of the 4 inputs is true."
