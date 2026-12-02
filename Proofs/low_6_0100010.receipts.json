@@ -1,0 +1,37 @@
+{
+ "closing_proof_refused": {
+  "entry": "09c436c8d5a6ec1590fce0c6eaec33243d75ee6bab48e5739b96f1717b3cc84b",
+  "reason_code": "timeout"
+ },
+ "cut": "low_6_0100010_by_step",
+ "goal": "symmetric-circuits",
+ "goal_commit": "03366ebd0e174ed36d4e966701ecbec4e11875e6",
+ "note": "This parent was closed on the accepted entries above, not by one check of a closing proof: its closing proof did not fit a check. docs/proving-ground-receipts-design.md",
+ "parent": "low_6_0100010",
+ "parent_fingerprint": "0ed72dd22e516635063997c765a5d0749f02c41d9a3be4f20183dcc0b93ef200",
+ "rests_on": [
+  {
+   "entry": "d37b4936040343abe17a0214121422ac587140afe40b3cf599f5e13024a4609e",
+   "fingerprint": "875578a782aff8e959129accf6dafa2f25dd5c414829ae922792f85f28077259",
+   "id": "low_6_0100010_by_step",
+   "seq": 339,
+   "what": "cut"
+  },
+  {
+   "entry": "c4312e506fc6bf50097d7aa5fe9cca8b706bc4576f85b6959938ecd4e45cfa6f",
+   "fingerprint": "1fb488ae57defb71a64a10397ae533d4b24e0232da8af367a3fc6939f8811242",
+   "id": "step",
+   "seq": 346,
+   "what": "child"
+  },
+  {
+   "entry": "358d15c27c06a37aad1cd6a42a05df7712e4988f8ea0476f3d86a1960ac5891c",
+   "fingerprint": "8876eae86aaa386c03bd5a321deef3dc87d98b988cef7a4e054851bd645225fe",
+   "id": "low_5_100010",
+   "seq": 501,
+   "what": "child"
+  }
+ ],
+ "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+ "v": 1
+}
