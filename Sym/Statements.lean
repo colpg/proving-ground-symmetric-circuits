@@ -374,3 +374,11 @@ abbrev Sym.all_equal_up.Statement : Prop :=
 /-- For every n from 2 on, no circuit of 2n - 4 gates decides whether its n inputs are all equal. -/
 abbrev Sym.all_equal_low.Statement : Prop :=
   ∀ n : Nat, 2 ≤ n → ¬ HasSize n (sym (2 ^ n + 1)) (2 * n - 4)
+
+
+/-! ## The statements of cut proposal `4b03eed4-f587-45b3-9c36-ec908faedcab` (a cut of `low_4_01010`), as dexagon filed them on 2026-12-01, from here to the next such heading or the end of the file.
+Nothing of the text is changed. sha256 of the text as filed: b033cf26fd3706101272e9bc710672e587fbd2c2e315ab06a67f5e22ac4cb82f -/
+abbrev Sym.weight_change_uses_all.Statement : Prop :=
+  ∀ n v j : Nat, j < n → v.testBit j ≠ v.testBit (j+1) →
+    ∀ i, i < n → ∃ k, k < 2^n ∧
+      Circuits.sym v (Circuits.bits n k) ≠ Circuits.sym v (Circuits.bits n (k ^^^ 2^i))
