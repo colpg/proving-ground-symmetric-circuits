@@ -83,6 +83,7 @@ jobs:
           key: selfcheck-state-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             selfcheck-state-${{ github.ref_name }}-
+            selfcheck-state-${{ github.base_ref }}-
 
       - name: Judge every answer present
         env:

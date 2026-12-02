@@ -1,0 +1,5 @@
+id = "three_of_four_by_one_of_four"
+parent = "low_4_00010"
+children = ["neg_in", "low_4_01000"]
+theorem = "ProvingGround.Cuts.three_of_four_by_one_of_four"
+proposal = "bcf065c2-29dd-455a-94b8-d3928460c80b"
