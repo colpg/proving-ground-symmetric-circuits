@@ -112,7 +112,7 @@ exists refutes it, and both are answers.
 | The number of true inputs among the 6 is 0, 4 or 5 | `0b0110001` | 12 | 14 | `up_6_1000110` | `within_6_1000110_12`, `within_6_1000110_13` | Knuth's 10 for `up_5_011000`, and `step` |
 
 What "at least" rests on: `step`, which is proved in this goal, applied to the smallest size of what
-is left when one input is fixed. That size is Knuth's, from his figure of smallest circuits for five
+is left when one input is fixed. That size is Knuth's, from the figure of smallest circuits for five
 inputs, the published result of a computer search. This goal has a proof of it in Lean for 0 of
 the 14, and only states it for the other 14. For 1 of the 14 the bound is one higher still, because the
 maintainer's program extended every smallest circuit of a restriction by two gates and found no
@@ -197,12 +197,12 @@ does not exist reads false, every gate counts, and negation needs no gate inside
   [2026-12-02-symmetric-circuits](https://github.com/colpg/proving-ground-results/blob/master/records/2026-12-02-symmetric-circuits.md)
   of the results repository, beside the search for an earlier machine-checked proof, which found none.
 - `all_equal_up` and `all_equal_low` were read against Schnorr's paper on 2026-12-02 by the maintainer, who
-  wrote them. His theorem is that the function which is true when all n inputs are equal needs exactly 2n - 3
-  operations, any of the sixteen operations of two arguments being allowed, and his induction starts at
-  n = 2: the function, the gates and the range of the two statements. His circuits have one entry for each
+  wrote them. The paper's theorem is that the function which is true when all n inputs are equal needs exactly 2n - 3
+  operations, any of the sixteen operations of two arguments being allowed, and its induction starts at
+  n = 2: the function, the gates and the range of the two statements. Its circuits have one entry for each
   input and no operation that ignores an argument. The circuits here may also hold a gate that ignores an
   argument or reads a wire that does not exist, which can only make a lower bound proved here the stronger
-  of the two. His two circuits of 2n - 3 gates compare neighbours, or compare every input with the first,
+  of the two. The paper's two circuits of 2n - 3 gates compare neighbours, or compare every input with the first,
   and join the comparisons. A reading by somebody who did not write the statements is still wanted.
 
 ## Where answers go
