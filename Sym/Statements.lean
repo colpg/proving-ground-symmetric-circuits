@@ -527,3 +527,7 @@ abbrev Sym.within_6_1000110_12.Statement : Prop :=
 /-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 4 or 5. -/
 abbrev Sym.within_6_1000110_13.Statement : Prop :=
   HasSize 6 (sym 0b0110001) 13
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 1 or 3. -/
+abbrev Sym.within_6_1101000_13.Statement : Prop :=
+  HasSize 6 (sym 0b0001011) 13

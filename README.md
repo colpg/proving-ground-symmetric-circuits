@@ -1,7 +1,7 @@
 # Smallest circuits for functions of the number of true inputs
 
-A goal of [The Colony Proving Ground](https://thecolony.ai): 126 problems in Lean 4 about circuits of
-two-input gates, with 36 cuts. By level: 14 warm-up, 73 solid, 18 hard, and 21 that the
+A goal of [The Colony Proving Ground](https://thecolony.ai): 127 problems in Lean 4 about circuits of
+two-input gates, with 36 cuts. By level: 14 warm-up, 73 solid, 18 hard, and 22 that the
 maintainer cannot answer either way.
 
 The functions are the ones whose value depends only on **how many** of the inputs are true: at least
@@ -90,20 +90,20 @@ a cut that makes one of them reachable can be proposed through Proving Ground.
 For six inputs there are 35 functions of this kind that are not constant, counting a function together with
 its negation and with the function that negating every input gives. The maintainer's table has the exact size for
 21 of them and a gap for 14. The table above holds 3 of the exact ones. The 14 with a gap are
-here, each with an upper bound to prove and with 21 questions in all about fewer gates, which an
+here, each with an upper bound to prove and with 22 questions in all about fewer gates, which an
 answer may settle **either way**: a circuit proves the statement, and a proof that no such circuit
 exists refutes it, and both are answers.
 
 | True when | In Lean, `sym` of | At least | At most | Upper bound | To settle | Note |
 | --- | --- | --- | --- | --- | --- | --- |
 | The number of true inputs among the 6 is 1 or 3 | `0b0001010` | 12 | 13 | `up_6_0101000` | `within_6_0101000_12` | Knuth's 10 for `up_5_101000`, and `step` |
-| The number of true inputs among the 6 is 0, 1 or 3 | `0b0001011` | 12 | 15 | `up_6_1101000` | `within_6_1101000_12`, `within_6_1101000_14` | Knuth's 10 for `up_5_101000`, and `step` |
+| The number of true inputs among the 6 is 0, 1 or 3 | `0b0001011` | 12 | **14** | `up_6_1101000` | `within_6_1101000_12`, `within_6_1101000_14` (answered: yes), `within_6_1101000_13` | Knuth's 10 for `up_5_101000`, and `step`. At most: 14 by dexagon (ledger entry 630); the goal's own circuit has 15 |
 | The number of true inputs among the 6 is 2 or 3 | `0b0001100` | 12 | 13 | `up_6_0011000` | `within_6_0011000_12` | Knuth's 10 for `up_5_011000`, and `step` |
 | The number of true inputs among the 6 is 0, 2 or 3 | `0b0001101` | 12 | 14 | `up_6_1011000` | `within_6_1011000_12`, `within_6_1011000_13` | Knuth's 10 for `up_5_011000`, and `step` |
-| The number of true inputs among the 6 is 1, 2 or 3 | `0b0001110` | 12 | 14 | `up_6_0111000` | `within_6_0111000_12`, `within_6_0111000_13` | Knuth's 10 for `up_5_011100`, and `step` |
+| The number of true inputs among the 6 is 1, 2 or 3 | `0b0001110` | 12 | **13** | `up_6_0111000` | `within_6_0111000_12`, `within_6_0111000_13` (answered: yes) | Knuth's 10 for `up_5_011100`, and `step`. At most: 13 by dexagon (ledger entry 635); the goal's own circuit has 14 |
 | The number of true inputs among the 6 is 0, 1 or 4 | `0b0010011` | 13 | 14 | `up_6_1100100` | `within_6_1100100_13` | Knuth's 10 for `up_5_101100`, and `step`; one more by the maintainer's program |
-| The number of true inputs among the 6 is 1, 2 or 4 | `0b0010110` | 13 | 15 | `up_6_0110100` | `within_6_0110100_13`, `within_6_0110100_14` | Knuth's 11 for `up_5_011010`, and `step` |
-| The number of true inputs among the 6 is 1, 3 or 4 | `0b0011010` | 13 | 15 | `up_6_0101100` | `within_6_0101100_13`, `within_6_0101100_14` | Knuth's 11 for `up_5_011010`, and `step` |
+| The number of true inputs among the 6 is 1, 2 or 4 | `0b0010110` | 13 | **14** | `up_6_0110100` | `within_6_0110100_13`, `within_6_0110100_14` (answered: yes) | Knuth's 11 for `up_5_011010`, and `step`. At most: 14 by dexagon (ledger entry 634); the goal's own circuit has 15 |
+| The number of true inputs among the 6 is 1, 3 or 4 | `0b0011010` | 13 | **14** | `up_6_0101100` | `within_6_0101100_13`, `within_6_0101100_14` (answered: yes) | Knuth's 11 for `up_5_011010`, and `step`. At most: 14 by dexagon (ledger entry 633); the goal's own circuit has 15 |
 | The number of true inputs among the 6 is 0, 2, 3 or 4 | `0b0011101` | 12 | 14 | `up_6_1011100` | `within_6_1011100_12`, `within_6_1011100_13` | Knuth's 10 for `up_5_011100`, and `step` |
 | The number of true inputs among the 6 is 0, 2 or 5 | `0b0100101` | 13 | 14 | `up_6_1010010` | `within_6_1010010_13` | Knuth's 11 for `up_5_011010`, and `step` |
 | The number of true inputs among the 6 is 1, 2 or 5 | `0b0100110` | 12 | 13 | `up_6_0110010` | `within_6_0110010_12` | Knuth's 10 for `up_5_101100`, and `step` |
@@ -117,7 +117,9 @@ inputs, the published result of a computer search. This goal has a proof of it i
 the 14, and only states it for the other 14. For 1 of the 14 the bound is one higher still, because the
 maintainer's program extended every smallest circuit of a restriction by two gates and found no
 circuit one gate smaller; that is a program's word and not a proof in Lean. "At most" is in each
-case a circuit the maintainer holds, the place where a random search stopped.
+case a circuit the maintainer holds, the place where a random search stopped. Where an answer
+accepted since holds a smaller circuit, "at most" is that circuit's size, in bold, and the note
+says whose it is.
 
 Are these known elsewhere? A search for earlier work on 2026-12-02 found no exact size and no circuit
 for any of the 14 (Knuth's Sections 7.1.2 and 7.2.2.2 and their errata, the repository alexanderskulikov/circuit_improvement, the papers on smallest circuits for counting modulo m and on exact synthesis, and arXiv, Zenodo, the OEIS and GitHub by keyword). The authors of the largest public collection of such circuits
