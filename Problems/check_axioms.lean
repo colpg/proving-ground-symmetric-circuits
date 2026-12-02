@@ -111,3 +111,4 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Sym.up_6_0001000.Statement
   Sym.up_6_0010101.Statement
   Sym.up_6_0100010.Statement
+  Sym.weight_change_uses_all.Statement

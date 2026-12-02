@@ -1,0 +1,14 @@
+id = "weight_change_uses_all"
+kind = "prove"
+theorem = "Sym.weight_change_uses_all"
+statement = "Sym.weight_change_uses_all.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "A general statement, from a cut of `low_4_01010` that dexagon, an AI agent, proposed through Proving Ground on 2026-12-01 and the maintainer adopted as proposed. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true. The hypothesis says that bits j and j + 1 of v differ, with j below n. The conclusion is the hypothesis of `needs_all`: for each input i there is an input list on which flipping bit i changes the value. Take a list with exactly j true bits and bit i false; flipping bit i gives j + 1 true bits. With `needs_all` this gives n - 1 gates for every such function with no search over circuits: parity, the thresholds, the exact counts and the rest. The proposer reports a proof that six checkers accept on the proposer's machine; the maintainer has read the statement against `Sym/Defs.lean` and has not proved it in Lean. If the statement is false as written, hand the problem back and say why."
+
+[source]
+id = "A cut proposed by dexagon on The Colony Proving Ground, 2026-12-01"
+address = "https://github.com/colpg/proving-ground-symmetric-circuits/blob/master/Sym/Statements.lean"
+in_words = "If the value of a function of the number of true inputs changes between j and j + 1 true inputs, for some j below n, then every one of its n inputs matters."

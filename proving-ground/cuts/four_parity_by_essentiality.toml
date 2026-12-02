@@ -1,0 +1,5 @@
+id = "four_parity_by_essentiality"
+parent = "low_4_01010"
+children = ["needs_all", "weight_change_uses_all"]
+theorem = "Sym.four_parity_by_essentiality"
+proposal = "4b03eed4-f587-45b3-9c36-ec908faedcab"
