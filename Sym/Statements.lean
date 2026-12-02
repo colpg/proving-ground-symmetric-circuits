@@ -268,9 +268,9 @@ abbrev Sym.low_5_001100.Statement : Prop :=
 abbrev Sym.exact_5_001100.Statement : Prop :=
   HasSize 5 (sym 0b001100) 8 ∧ ¬ HasSize 5 (sym 0b001100) 7
 
-/-- Some circuit of at most 11 gates decides whether the number of true inputs among the 5 is 0, 2 or 3. -/
+/-- Some circuit of at most 10 gates decides whether the number of true inputs among the 5 is 0, 2 or 3. -/
 abbrev Sym.up_5_101100.Statement : Prop :=
-  HasSize 5 (sym 0b001101) 11
+  HasSize 5 (sym 0b001101) 10
 
 /-- Some circuit of at most 10 gates decides whether the number of true inputs among the 5 is 1, 2 or 3. -/
 abbrev Sym.up_5_011100.Statement : Prop :=

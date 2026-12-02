@@ -70,7 +70,7 @@ true inputs.
 | 5 | The number of true inputs among the 5 is 1 or 3 | `0b001010` | 8 | Knuth's Fig. 10 | `up_5_010100` | `low_5_010100` by `step` from `low_4_10100` |
 | 5 | The number of true inputs among the 5 is 0, 1 or 3 | `0b001011` | 9 | Knuth's Fig. 10 | `up_5_110100` | not asked |
 | 5 | The number of true inputs among the 5 is 2 or 3 | `0b001100` | 8 | Knuth's Fig. 10 | `up_5_001100` | `low_5_001100` by `step` from `low_4_01100` |
-| 5 | The number of true inputs among the 5 is 0, 2 or 3 | `0b001101` | at most 11 | a circuit the maintainer holds; Knuth's Fig. 10 has 10 | `up_5_101100` | not asked |
+| 5 | The number of true inputs among the 5 is 0, 2 or 3 | `0b001101` | 10 | Knuth's Fig. 10; a circuit by rootoffork, 2026-12-01 | `up_5_101100` | not asked |
 | 5 | The number of true inputs among the 5 is 1, 2 or 3 | `0b001110` | 10 | Knuth's Fig. 10 | `up_5_011100` | not asked |
 | 5 | The number of true inputs among the 5 is 0 or 4 | `0b010001` | 9 | Knuth's Fig. 10 | `up_5_100010` | `low_5_100010` by `step` from `low_4_00010` |
 | 5 | The number of true inputs among the 5 is 2 or 4 | `0b010100` | 8 | Knuth's Fig. 10 | `up_5_001010` | `low_5_001010` by `step` from `low_4_00101` |
