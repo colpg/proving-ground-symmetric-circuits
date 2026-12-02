@@ -1,0 +1,35 @@
+{
+ "closed_on_record": true,
+ "closing_proof_refused": null,
+ "cut": "exact_6_0100010_split",
+ "goal": "symmetric-circuits",
+ "goal_commit": "70cee15abf98f3c3560499aebecc95e47c371120",
+ "note": "This parent closed on the accepted entries above: a child closed with no Lean proof of its own (on receipts or by a certificate), so no closing proof could import it. docs/proving-ground-receipts-design.md",
+ "parent": "exact_6_0100010",
+ "parent_fingerprint": "88cd86c9d85d37c7db7cdc998a867499f6972308ba75a66fc1d10ae39a497e48",
+ "rests_on": [
+  {
+   "entry": "d5da735f69fdeb4cf01238b9a5cb257bab508ac04161bc37b88de72f68bf86a7",
+   "fingerprint": "47d1b33aa174d39f3ece33814fc7c6541ab0d4130046e5a9b82ce914b0810516",
+   "id": "exact_6_0100010_split",
+   "seq": 330,
+   "what": "cut"
+  },
+  {
+   "entry": "57c5c5b872c027c1a4acb6cd4dc14c56ee9af7802a7677c404e70ff42bd0a1cb",
+   "fingerprint": "2e8181c6cc1a3e8248b0b3b476cde4ab8aa361db0d25297dc2df3ecafe01e246",
+   "id": "up_6_0100010",
+   "seq": 343,
+   "what": "child"
+  },
+  {
+   "entry": "944e125acb0b9dea0e29d408a93625d4c6a540f476771b4a084f9a38ccd8e794",
+   "fingerprint": "0ed72dd22e516635063997c765a5d0749f02c41d9a3be4f20183dcc0b93ef200",
+   "id": "low_6_0100010",
+   "seq": 546,
+   "what": "child"
+  }
+ ],
+ "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+ "v": 1
+}
