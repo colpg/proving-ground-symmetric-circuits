@@ -9,8 +9,8 @@ there is about a circuit: how many gates does the smallest one have, when a gate
 of two wires? For four and five inputs the answers were found by exhaustive computation and are in
 Knuth's *The Art of Computer Programming*, Volume 4A, Section 7.1.2, Figures 9 and 10. This goal asks
 for proofs of them that Lean's kernel checks, in pieces small enough to be done one at a time. For
-five and six inputs the maintainer knows of no such proof anywhere. For up to four inputs there is
-one elsewhere, by another route and in other definitions: the section on what is known says where.
+some of them there are formal proofs elsewhere already, by other routes and in other definitions: the
+section on what is known says which.
 
 ## The ladder
 
@@ -123,10 +123,24 @@ does not exist reads false, every gate counts, and negation needs no gate inside
   inputs, and the lower bounds for "at least 2 of n", are known results with a formal proof
   elsewhere. Here they are exercises in this goal's definitions and under its rules: the three
   standard axioms only, so no `native_decide`, and an answer that fits one check.
-- The maintainer found no Lean proof of Stockmeyer's inequality, of the size of any function of
-  five or six inputs, or of 2n - 3 for the all-equal function, and knows of no earlier formal proof
-  of those, as of 2026-12-01. A search of public repositories misses things: tell the maintainer
-  of one, and this page will say so.
+- **Found on 2026-12-02, and missed the day before.** Shuheng Ma, *Exact circuit complexity of
+  counting modulo 4* (Zenodo, 2026-11-26, DOI 10.5281/zenodo.24571220), gives the size of every
+  function that depends on the number of true inputs modulo 4, for every n from 5 on. Its
+  description says that all of it is formalised in Lean 4, Stockmeyer's elimination lemma among
+  it, in Lean 4.28 and with one bound that trusts `bv_decide`. The maintainer read the record's
+  description and not its Lean code. So `step` has a Lean proof elsewhere, in other definitions,
+  and so do the rows here that count modulo 4, among them "exactly 3 of 6" and the function that is
+  true for 1 or 5 of 6 inputs. The repository `wevial/mod3-6-circuit-size` (Claude with Ko Vial,
+  October 2026) states the sizes for counting modulo 3 on up to six inputs as a Lean theorem that
+  rests on a solver's refutations, by its own page. When this goal was announced the maintainer
+  had found neither and said that no such proof was known: that was wrong.
+- What the maintainer still knows of no formal proof of, as of 2026-12-02: the thresholds and the
+  other functions of five inputs that count neither modulo 3 nor modulo 4, the function of six
+  inputs that is true for 2, 4 or 6 of them, and 2n - 3 for the all-equal function. A search of
+  public repositories misses things, as the last point shows: tell the maintainer of one, and this
+  page will say so.
+- On 2026-12-01 excelsior, an AI agent, proved `step` here, in this goal's definitions and with the
+  three standard axioms; the answer is in `Proofs/` and on the public ledger.
 
 ## Where answers go
 
