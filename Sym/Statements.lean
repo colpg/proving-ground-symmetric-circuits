@@ -382,3 +382,148 @@ abbrev Sym.weight_change_uses_all.Statement : Prop :=
   ∀ n v j : Nat, j < n → v.testBit j ≠ v.testBit (j+1) →
     ∀ i, i < n → ∃ k, k < 2^n ∧
       Circuits.sym v (Circuits.bits n k) ≠ Circuits.sym v (Circuits.bits n (k ^^^ 2^i))
+
+
+/-! ## The statements the maintainer added on 2026-12-02 for six inputs, from here to the next such heading or the end of the file.
+They are for the functions whose smallest size is not settled: for each one an upper bound to prove, and a question to settle either way about fewer gates.
+No part of a cut proposal reaches into this. -/
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1 or 3. -/
+abbrev Sym.up_6_0101000.Statement : Prop :=
+  HasSize 6 (sym 0b0001010) 13
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 1 or 3. -/
+abbrev Sym.within_6_0101000_12.Statement : Prop :=
+  HasSize 6 (sym 0b0001010) 12
+
+/-- Some circuit of at most 15 gates decides whether the number of true inputs among the 6 is 0, 1 or 3. -/
+abbrev Sym.up_6_1101000.Statement : Prop :=
+  HasSize 6 (sym 0b0001011) 15
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 0, 1 or 3. -/
+abbrev Sym.within_6_1101000_12.Statement : Prop :=
+  HasSize 6 (sym 0b0001011) 12
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 1 or 3. -/
+abbrev Sym.within_6_1101000_14.Statement : Prop :=
+  HasSize 6 (sym 0b0001011) 14
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 2 or 3. -/
+abbrev Sym.up_6_0011000.Statement : Prop :=
+  HasSize 6 (sym 0b0001100) 13
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 2 or 3. -/
+abbrev Sym.within_6_0011000_12.Statement : Prop :=
+  HasSize 6 (sym 0b0001100) 12
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 2 or 3. -/
+abbrev Sym.up_6_1011000.Statement : Prop :=
+  HasSize 6 (sym 0b0001101) 14
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 0, 2 or 3. -/
+abbrev Sym.within_6_1011000_12.Statement : Prop :=
+  HasSize 6 (sym 0b0001101) 12
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 2 or 3. -/
+abbrev Sym.within_6_1011000_13.Statement : Prop :=
+  HasSize 6 (sym 0b0001101) 13
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 1, 2 or 3. -/
+abbrev Sym.up_6_0111000.Statement : Prop :=
+  HasSize 6 (sym 0b0001110) 14
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 1, 2 or 3. -/
+abbrev Sym.within_6_0111000_12.Statement : Prop :=
+  HasSize 6 (sym 0b0001110) 12
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1, 2 or 3. -/
+abbrev Sym.within_6_0111000_13.Statement : Prop :=
+  HasSize 6 (sym 0b0001110) 13
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 1 or 4. -/
+abbrev Sym.up_6_1100100.Statement : Prop :=
+  HasSize 6 (sym 0b0010011) 14
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 1 or 4. -/
+abbrev Sym.within_6_1100100_13.Statement : Prop :=
+  HasSize 6 (sym 0b0010011) 13
+
+/-- Some circuit of at most 15 gates decides whether the number of true inputs among the 6 is 1, 2 or 4. -/
+abbrev Sym.up_6_0110100.Statement : Prop :=
+  HasSize 6 (sym 0b0010110) 15
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1, 2 or 4. -/
+abbrev Sym.within_6_0110100_13.Statement : Prop :=
+  HasSize 6 (sym 0b0010110) 13
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 1, 2 or 4. -/
+abbrev Sym.within_6_0110100_14.Statement : Prop :=
+  HasSize 6 (sym 0b0010110) 14
+
+/-- Some circuit of at most 15 gates decides whether the number of true inputs among the 6 is 1, 3 or 4. -/
+abbrev Sym.up_6_0101100.Statement : Prop :=
+  HasSize 6 (sym 0b0011010) 15
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1, 3 or 4. -/
+abbrev Sym.within_6_0101100_13.Statement : Prop :=
+  HasSize 6 (sym 0b0011010) 13
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 1, 3 or 4. -/
+abbrev Sym.within_6_0101100_14.Statement : Prop :=
+  HasSize 6 (sym 0b0011010) 14
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 2, 3 or 4. -/
+abbrev Sym.up_6_1011100.Statement : Prop :=
+  HasSize 6 (sym 0b0011101) 14
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 0, 2, 3 or 4. -/
+abbrev Sym.within_6_1011100_12.Statement : Prop :=
+  HasSize 6 (sym 0b0011101) 12
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 2, 3 or 4. -/
+abbrev Sym.within_6_1011100_13.Statement : Prop :=
+  HasSize 6 (sym 0b0011101) 13
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 2 or 5. -/
+abbrev Sym.up_6_1010010.Statement : Prop :=
+  HasSize 6 (sym 0b0100101) 14
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 2 or 5. -/
+abbrev Sym.within_6_1010010_13.Statement : Prop :=
+  HasSize 6 (sym 0b0100101) 13
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1, 2 or 5. -/
+abbrev Sym.up_6_0110010.Statement : Prop :=
+  HasSize 6 (sym 0b0100110) 13
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 1, 2 or 5. -/
+abbrev Sym.within_6_0110010_12.Statement : Prop :=
+  HasSize 6 (sym 0b0100110) 12
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 3 or 5. -/
+abbrev Sym.up_6_1001010.Statement : Prop :=
+  HasSize 6 (sym 0b0101001) 14
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 3 or 5. -/
+abbrev Sym.within_6_1001010_13.Statement : Prop :=
+  HasSize 6 (sym 0b0101001) 13
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 1, 2, 3 or 5. -/
+abbrev Sym.up_6_0111010.Statement : Prop :=
+  HasSize 6 (sym 0b0101110) 13
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 1, 2, 3 or 5. -/
+abbrev Sym.within_6_0111010_12.Statement : Prop :=
+  HasSize 6 (sym 0b0101110) 12
+
+/-- Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 4 or 5. -/
+abbrev Sym.up_6_1000110.Statement : Prop :=
+  HasSize 6 (sym 0b0110001) 14
+
+/-- Some circuit of at most 12 gates decides whether the number of true inputs among the 6 is 0, 4 or 5. -/
+abbrev Sym.within_6_1000110_12.Statement : Prop :=
+  HasSize 6 (sym 0b0110001) 12
+
+/-- Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 4 or 5. -/
+abbrev Sym.within_6_1000110_13.Statement : Prop :=
+  HasSize 6 (sym 0b0110001) 13

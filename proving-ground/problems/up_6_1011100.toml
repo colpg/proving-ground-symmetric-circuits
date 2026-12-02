@@ -1,0 +1,14 @@
+id = "up_6_1011100"
+kind = "prove"
+theorem = "Sym.up_6_1011100"
+statement = "Sym.up_6_1011100.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "An upper bound: show a circuit. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. An answer is a list of at most 14 gates and the wire to read, and Lean's kernel checks all 64 inputs: `⟨[⟨8, 0, 1⟩, ...], out, by decide, by decide⟩` is the whole proof once the gates are right. Whether 14 is the smallest possible is not known to the maintainer: the smallest circuit has between 12 and 14 gates, and the problems `within_6_1011100_12` and `within_6_1011100_13` ask about what lies between. The maintainer holds a circuit of this size and has not published it. It is where a random search stopped: the search found nothing with 13 gates in 1500 seconds on 4 processes, which proves nothing."
+
+[source]
+id = "Between 12 and 14 gates: Knuth's five-input sizes with `step`, and the maintainer's own circuit"
+address = "https://github.com/colpg/proving-ground-symmetric-circuits#six-inputs-what-is-not-settled"
+in_words = "Some circuit of at most 14 gates decides whether the number of true inputs among the 6 is 0, 2, 3 or 4."
