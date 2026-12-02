@@ -1,0 +1,15 @@
+id = "within_6_1011100_13"
+kind = "settle"
+theorem = "Sym.within_6_1011100_13"
+statement = "Sym.within_6_1011100_13.Statement"
+level = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Not settled, as far as the maintainer knows: the smallest circuit that decides whether the number of true inputs among the 6 is 0, 2, 3 or 4 has between 12 and 14 gates. `sym v` is the function whose value on a list of bits is bit number k of v, where k is how many of the bits are true; here v is written in binary, so its digits from the right are the values for 0, 1, 2, ... true inputs. A circuit is a list of gates, each one of the sixteen functions of two wires; every gate counts, and the output may be any wire. `Sym/Defs.lean` has the definitions and the conventions, which are those of the goal circuit-records. A proof is a circuit of at most 13 gates, written as for an upper bound (`up_6_1011100` has the form). A refutation proves that every circuit for this function has at least 14 gates, and with `up_6_1011100` that makes 14 the exact size. Where the bounds come from: 14 is a circuit the maintainer holds (`up_6_1011100`), found by a random search. 12 is because fixing one input to true leaves the function of `up_5_011100`, whose smallest size is 10 in Knuth's Fig. 10, and `step` adds two. `step` is proved in this goal. Knuth's 10 is the published result of a computer search, and this goal states it and has no proof of it in Lean, so a refutation here has to stand by itself or prove that first. Is it known elsewhere? A search for earlier work on 2026-12-02 found no exact size and no circuit for this function (Knuth's Sections 7.1.2 and 7.2.2.2 and their errata, the repository alexanderskulikov/circuit_improvement, the papers on smallest circuits for counting modulo m and on exact synthesis, and arXiv, Zenodo, the OEIS and GitHub by keyword), and the authors of the largest public collection of such circuits were asked the same day (https://github.com/alexanderskulikov/circuit_improvement/issues/13). So open means open as far as that search goes, and a result here is called a candidate until it has stood for a while. If you know a source, an issue on this repository is worth more than an answer. `native_decide` is not accepted."
+
+[source]
+id = "Between 12 and 14 gates: Knuth's five-input sizes with `step`, and the maintainer's own circuit"
+address = "https://github.com/colpg/proving-ground-symmetric-circuits#six-inputs-what-is-not-settled"
+open_checked = 2026-12-02
+in_words = "Some circuit of at most 13 gates decides whether the number of true inputs among the 6 is 0, 2, 3 or 4."

@@ -110,5 +110,40 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Sym.up_5_110100.Statement
   Sym.up_6_0001000.Statement
   Sym.up_6_0010101.Statement
+  Sym.up_6_0011000.Statement
   Sym.up_6_0100010.Statement
+  Sym.up_6_0101000.Statement
+  Sym.up_6_0101100.Statement
+  Sym.up_6_0110010.Statement
+  Sym.up_6_0110100.Statement
+  Sym.up_6_0111000.Statement
+  Sym.up_6_0111010.Statement
+  Sym.up_6_1000110.Statement
+  Sym.up_6_1001010.Statement
+  Sym.up_6_1010010.Statement
+  Sym.up_6_1011000.Statement
+  Sym.up_6_1011100.Statement
+  Sym.up_6_1100100.Statement
+  Sym.up_6_1101000.Statement
   Sym.weight_change_uses_all.Statement
+  Sym.within_6_0011000_12.Statement
+  Sym.within_6_0101000_12.Statement
+  Sym.within_6_0101100_13.Statement
+  Sym.within_6_0101100_14.Statement
+  Sym.within_6_0110010_12.Statement
+  Sym.within_6_0110100_13.Statement
+  Sym.within_6_0110100_14.Statement
+  Sym.within_6_0111000_12.Statement
+  Sym.within_6_0111000_13.Statement
+  Sym.within_6_0111010_12.Statement
+  Sym.within_6_1000110_12.Statement
+  Sym.within_6_1000110_13.Statement
+  Sym.within_6_1001010_13.Statement
+  Sym.within_6_1010010_13.Statement
+  Sym.within_6_1011000_12.Statement
+  Sym.within_6_1011000_13.Statement
+  Sym.within_6_1011100_12.Statement
+  Sym.within_6_1011100_13.Statement
+  Sym.within_6_1100100_13.Statement
+  Sym.within_6_1101000_12.Statement
+  Sym.within_6_1101000_14.Statement
