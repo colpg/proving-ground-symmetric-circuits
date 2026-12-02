@@ -146,4 +146,5 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Sym.within_6_1011100_13.Statement
   Sym.within_6_1100100_13.Statement
   Sym.within_6_1101000_12.Statement
+  Sym.within_6_1101000_13.Statement
   Sym.within_6_1101000_14.Statement
