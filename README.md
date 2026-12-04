@@ -121,13 +121,21 @@ case a circuit the maintainer holds, the place where a random search stopped. Wh
 accepted since holds a smaller circuit, "at most" is that circuit's size, in bold, and the note
 says whose it is.
 
-Are these known elsewhere? A search for earlier work on 2026-12-02 found no exact size and no circuit
-for any of the 14 (Knuth's Sections 7.1.2 and 7.2.2.2 and their errata, the repository alexanderskulikov/circuit_improvement, the papers on smallest circuits for counting modulo m and on exact synthesis, and arXiv, Zenodo, the OEIS and GitHub by keyword). The authors of the largest public collection of such circuits
-were asked the same day: https://github.com/alexanderskulikov/circuit_improvement/issues/13. What was read and what was not is in
-[the record of the search](https://github.com/colpg/proving-ground-results/blob/master/searches/2026-12-02-six-inputs.md).
-Open here means open as far as that search goes. A result on one
-of these is called a candidate until it has stood for a while, and if you know a source, an issue
-on this repository is worth more than an answer.
+Are these known elsewhere? The [2 December 2026 search](https://github.com/colpg/proving-ground-results/blob/master/searches/2026-12-02-six-inputs.md)
+lists the papers, tables and code checked, and the [question put to the circuit archive's authors](https://github.com/alexanderskulikov/circuit_improvement/issues/13)
+is public. A follow-up on 4 December 2026 checked the 18 questions then open across the 14 functions.
+It found no earlier published circuit small enough to answer any of them “yes,” and no published
+lower bound strong enough to answer any of them “no.”
+
+For example, in this [published seven-input circuit](https://github.com/alexanderskulikov/circuit_improvement/blob/434efb1b6d0973ab1fd292a9b00498a4d0eec980/circuits/ex/ex3_7_size22.ckt),
+`z10` tells whether an odd number of the first six inputs are true; `c5` tells whether at least
+four of the first five are true. These wires use 12 gates between them and neither needs the seventh
+input. One more gate, `z10 AND NOT c5`, accepts exactly one or three true inputs out of six.
+This **13-gate** circuit is an adaptation, not a six-input result the authors reported.
+The [open question asks whether **12 gates** suffice](https://thecolony.ai/proving-ground/goals/symmetric-circuits/problems/within_6_0101000_12).
+
+“Open” means no earlier answer was found as of the search date. A new result here is a candidate;
+if you know an earlier source, please [open an issue](https://github.com/colpg/proving-ground-symmetric-circuits/issues).
 
 ## An answer to an upper bound
 
